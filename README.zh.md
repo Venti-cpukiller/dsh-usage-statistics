@@ -16,7 +16,7 @@ bundle 加入。它只注册一个 `usage-stats` 行，不依赖其它插件。
 # 插件 → 添加插件 → 选择该目录
 ```
 
-该包也可以发布为 npm 包 `dsh-usage-stats`。
+该包也可以发布为 npm 包 `dsh-usage-statistics`。
 
 ## 功能概览
 
@@ -36,7 +36,7 @@ bundle 加入。它只注册一个 `usage-stats` 行，不依赖其它插件。
 
 ## 仓库地址
 
-<https://github.com/Venti-cpukiller/dsh-usage-stats>
+<https://github.com/Venti-cpukiller/dsh-usage-statistics>
 
 ## 数据来源
 

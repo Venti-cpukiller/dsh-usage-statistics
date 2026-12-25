@@ -18,7 +18,7 @@ Manager, or add it to a profile as a local bundle. It registers a single
 # Plugins → Add plugin → select this directory
 ```
 
-The package is also publishable to npm as `dsh-usage-stats`.
+The package is also publishable to npm as `dsh-usage-statistics`.
 
 ## What it shows
 
@@ -43,7 +43,7 @@ Below them:
 
 ## Repository
 
-<https://github.com/Venti-cpukiller/dsh-usage-stats>
+<https://github.com/Venti-cpukiller/dsh-usage-statistics>
 
 ## Where the numbers come from
 

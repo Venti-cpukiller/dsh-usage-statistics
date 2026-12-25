@@ -6,6 +6,6 @@
 # whatever this value is. Lower it to see an actively growing session sooner.
 - insert:
     - id: usage-stats
-      name: 'dsh-usage-stats'
+      name: 'dsh-usage-statistics'
       config:
         cacheTtlMs: 30000

@@ -39,7 +39,7 @@ sandbox.window = sandbox
 new Function('window', 'document', `${source}\nreturn window.__ModuleLoader__`)(sandbox, documentStub)
 
 check('registers exactly one module', registration !== undefined)
-check('module id equals the package name', registration?.id === 'dsh-usage-stats', registration?.id)
+check('module id equals the package name', registration?.id === 'dsh-usage-statistics', registration?.id)
 
 let requiredNotFound
 const moduleExports = registration.factory((name) => {
@@ -89,7 +89,7 @@ moduleExports.apply(ctx)
 check('registers a stylesheet effect', disposals.some(entry => String(entry.label).includes('stylesheet')))
 const styleTag = styles[0]
 check('mounts one style element', styles.length === 1, String(styles.length))
-check('the stylesheet is namespaced', styleTag?.__marker === undefined && source.includes("'dsh-usage-stats'"))
+check('the stylesheet is namespaced', styleTag?.__marker === undefined && source.includes("'dsh-usage-statistics'"))
 
 check('registers locale dictionaries', localeRegistered?.ns === 'usageStats', localeRegistered?.ns)
 check('ships English and Chinese', localeRegistered !== undefined

@@ -15,7 +15,7 @@
  * Per-session folds are cached by storage revision, so a repeat request over
  * an unchanged library re-reads no log.
  *
- * @module dsh-usage-stats
+ * @module dsh-usage-statistics
  */
 
 /** Cordis plugin name. */

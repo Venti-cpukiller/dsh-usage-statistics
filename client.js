@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-usage-stats',
+  id: 'dsh-usage-statistics',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -323,7 +323,7 @@ window.__ModuleLoader__.load({
     function installStyles(ctx) {
       ctx.effect(() => {
         const tag = document.createElement('style')
-        tag.setAttribute('data-plugin-css', 'dsh-usage-stats')
+        tag.setAttribute('data-plugin-css', 'dsh-usage-statistics')
         tag.textContent = CSS
         document.head.appendChild(tag)
         return () => { tag.remove() }
@@ -1223,7 +1223,7 @@ window.__ModuleLoader__.load({
           name: 'main',
           key: PANEL_ID,
           locale: NS,
-          registrant: 'dsh-usage-stats',
+          registrant: 'dsh-usage-statistics',
         }, () => h(UsagePage, { ctx })))
 
         // The left-navigation entry; clicking it dispatches the panel key above.
@@ -1233,7 +1233,7 @@ window.__ModuleLoader__.load({
           order: 45,
           label: () => t('nav'),
           locale: NS,
-          registrant: 'dsh-usage-stats',
+          registrant: 'dsh-usage-statistics',
         }, NavIcon))
       },
     }

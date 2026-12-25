@@ -1,5 +1,5 @@
 {
-  "name": "dsh-usage-stats",
+  "name": "dsh-usage-statistics",
   "version": "1.0.0",
   "description": "Daily token consumption statistics for DeepSeek Harness: totals, streaks, an activity heatmap, a daily trend chart and per-model shares, folded from this machine's saved session logs.",
   "license": "MIT",
@@ -15,11 +15,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Venti-cpukiller/dsh-usage-stats.git"
+    "url": "https://github.com/Venti-cpukiller/dsh-usage-statistics.git"
   },
-  "homepage": "https://github.com/Venti-cpukiller/dsh-usage-stats#readme",
+  "homepage": "https://github.com/Venti-cpukiller/dsh-usage-statistics#readme",
   "bugs": {
-    "url": "https://github.com/Venti-cpukiller/dsh-usage-stats/issues"
+    "url": "https://github.com/Venti-cpukiller/dsh-usage-statistics/issues"
   },
   "engines": {
     "dsh": "^0.3.0-rc.2"
