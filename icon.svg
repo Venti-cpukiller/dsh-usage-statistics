@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Usage statistics">
+  <g fill="none" stroke="#247bbf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.5 28.5h21"/>
+    <path d="M12.5 28.5v-6.4"/>
+    <path d="M18 28.5v-12"/>
+    <path d="M23.5 28.5V17"/>
+  </g>
+  <circle cx="23.5" cy="12.4" r="2.3" fill="#247bbf"/>
+</svg>

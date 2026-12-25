@@ -1,0 +1,67 @@
+{
+  "name": "dsh-usage-stats",
+  "version": "1.0.0",
+  "description": "Daily token consumption statistics for DeepSeek Harness: totals, streaks, an activity heatmap, a daily trend chart and per-model shares, folded from this machine's saved session logs.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "token",
+    "usage",
+    "statistics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Venti-cpukiller/dsh-usage-stats.git"
+  },
+  "homepage": "https://github.com/Venti-cpukiller/dsh-usage-stats#readme",
+  "bugs": {
+    "url": "https://github.com/Venti-cpukiller/dsh-usage-stats/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "scripts/check-fold.mjs",
+    "scripts/check-client.mjs"
+  ],
+  "scripts": {
+    "check": "node scripts/check-fold.mjs && node scripts/check-client.mjs"
+  },
+  "icon": "./icon.svg",
+  "meta": {
+    "title": "Usage statistics",
+    "description": "A daily token-consumption page: lifetime and peak totals, streaks, a year-long activity heatmap, a daily trend chart with a 7/30-day range switch, and per-model shares."
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

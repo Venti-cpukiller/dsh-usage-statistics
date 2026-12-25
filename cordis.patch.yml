@@ -1,0 +1,11 @@
+# The usage statistics page.
+#
+# `cacheTtlMs` bounds how long a finished report is reused before the saved
+# session logs are folded again. Per-session folds are cached separately by
+# storage revision, so a repeat read over an unchanged library re-reads no log
+# whatever this value is. Lower it to see an actively growing session sooner.
+- insert:
+    - id: usage-stats
+      name: 'dsh-usage-stats'
+      config:
+        cacheTtlMs: 30000

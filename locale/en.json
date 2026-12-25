@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Usage statistics",
+    "description": "A daily token-consumption page for this machine. It folds every saved session log into lifetime and peak token totals, current and longest streaks, and the longest chat span; draws a year-long activity heatmap with daily/weekly/cumulative readings; charts the daily trend over the last 7 or 30 days with per-model hover details; and rings the per-model share. Open it from the Usage entry in the left panel list, then Refresh to re-read the logs."
+  }
+}
